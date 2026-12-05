@@ -1,0 +1,34 @@
+{
+  "name": "Birr Recharge — Airtime, Data, TV, Electricity & Cards",
+  "short_name": "Birr Recharge",
+  "description": "Buy airtime, data, TV, electricity, exam pins and printable recharge cards; fund a secure wallet; track every order. Fast, secure, honest.",
+  "id": "/",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f5f7f4",
+  "theme_color": "#0c7a4f",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": ["finance", "shopping", "utilities"],
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
